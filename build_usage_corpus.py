@@ -1,3 +1,4 @@
+import os
 """
 build_usage_corpus.py — BuddhaSSD Phase 1
 針對五個核心術語，從三部論典抽取含上下文的 usage corpus
@@ -69,7 +70,7 @@ def get_term_juans_from_neo4j(term):
         from neo4j import GraphDatabase
         driver = GraphDatabase.driver(
             "bolt://localhost:7687",
-            auth=("neo4j", "buddhist123")
+            auth=("neo4j", os.environ.get("NEO4J_PASS", ""))
         )
         with driver.session() as s:
             rows = s.run("""

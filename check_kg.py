@@ -1,8 +1,9 @@
+import os
 import sys
 sys.path.insert(0, "C:/buddha")
 from neo4j import GraphDatabase
 
-driver = GraphDatabase.driver("bolt://localhost:7687", auth=("neo4j", "buddhist123"))
+driver = GraphDatabase.driver("bolt://localhost:7687", auth=("neo4j", os.environ.get("NEO4J_PASS", "")))
 terms  = ["阿賴耶識", "種子", "習氣", "依他起", "轉依"]
 
 WORKS = {
