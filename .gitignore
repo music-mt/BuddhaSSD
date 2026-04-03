@@ -1,0 +1,29 @@
+python -c "
+content = '''# 語料快取（大檔案）
+corpus_cache/
+
+# 嵌入向量（大檔案）
+embeddings/*.npy
+
+# Python 暫存
+__pycache__/
+*.pyc
+*.pyo
+
+# 環境設定
+.env
+
+# Windows 暫存
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# 備份
+*.bak
+*.tmp
+'''
+open('.gitignore','w',encoding='utf-8').write(content)
+print('✅ .gitignore 建立完成')
+"
