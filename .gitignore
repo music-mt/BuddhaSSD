@@ -27,3 +27,8 @@ desktop.ini
 open('.gitignore','w',encoding='utf-8').write(content)
 print('✅ .gitignore 建立完成')
 "
+# 內部操作文件
+CLAUDE.md
+
+# 內部操作文件
+CLAUDE.md
